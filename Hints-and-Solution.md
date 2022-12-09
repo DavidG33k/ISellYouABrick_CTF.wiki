@@ -46,7 +46,7 @@ Lastly, thanks to the latest discovery, we can now access to a page in which the
 Inside the `admin.php` page can be found some hints that should lead the attacker to pay more attention to the `User-Agent` header of the request. In facts, looking at the code it's pretty straight forward that the `User-Agent` is being logged using `shell_exec`, opening the possibility to an `rce`.
 
 The code sanitize the `User-Agent` with the use of a blacklist, but there are some characters that are still allowed, most importantly `` ` ``, `/`, `$` and `;`.
-Also some commands are blacklisted, but this filtering is just a one time sanitization (e.g. things like `netnetcatcat` are allowed, even if `netcat` is not, resulting right in the string `netcat`).
+Also some commands are blacklisted, but this filtering is just a one time sanitization (e.g. things like `netcacatt` are allowed, even if `cat` is not, resulting right in the string `netcat`).
 
 An example of exploitation of this RCE can be:
 ```
