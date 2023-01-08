@@ -63,5 +63,5 @@ Understood this, it's relatively easy to setup a reverse shell with ngrok (with 
 Retrieve the final flag and... it's done! You did it! Congratulations on completing our "ctf"!
 <details>
 <summary>Video demo</summary>
-[Click here](https://youtu.be/pEvuhf4wyMU)
+https://youtu.be/pEvuhf4wyMU
 </details>
